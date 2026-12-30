@@ -3,122 +3,128 @@
   "file": "feedback-record.pdf",
   "download": "單位人員意見反應紀錄表.pdf",
   "pages": 1,
-  "sha1": "088ab68009b3"
+  "sha1": "a3102b8db167"
  },
  "單位人員申訴紀錄表": {
   "file": "complaint-record.pdf",
   "download": "單位人員申訴紀錄表.pdf",
   "pages": 1,
-  "sha1": "f4f641b93984"
+  "sha1": "1104d269e874"
  },
  "定期檢討改善紀錄表": {
   "file": "review-improvement-record.pdf",
   "download": "定期檢討改善紀錄表.pdf",
   "pages": 1,
-  "sha1": "966329c9e1ed"
+  "sha1": "560550a11712"
  },
  "居家訪視人員安全事件通報表": {
   "file": "home-visit-safety-report.pdf",
   "download": "居家訪視人員安全事件通報表.pdf",
   "pages": 1,
-  "sha1": "b6668b162f18"
+  "sha1": "70f2fad556d5"
  },
  "職業災害報告單": {
   "file": "occupational-injury-report.pdf",
   "download": "職業災害報告單.pdf",
   "pages": 1,
-  "sha1": "e0b5f3860772"
+  "sha1": "7d158aa5bca9"
  },
  "附件六：通報記錄單（個案／案家使用）": {
   "file": "ch15-incident-record-client.pdf",
   "download": "附件六：通報記錄單（個案／案家使用）.pdf",
   "pages": 1,
-  "sha1": "11f336de5957"
+  "sha1": "806031b680b6"
  },
  "附件六：通報記錄單（單位人員使用）": {
   "file": "ch15-incident-record-staff.pdf",
   "download": "附件六：通報記錄單（單位人員使用）.pdf",
   "pages": 1,
-  "sha1": "fed162c1d0ba"
+  "sha1": "97ab91f39c72"
  },
  "個案資料借閱申請表": {
   "file": "case-record-access-request.pdf",
   "download": "個案資料借閱申請表.pdf",
   "pages": 1,
-  "sha1": "c2b76ba1706f"
+  "sha1": "4f2cc4db38f0"
  },
  "器材設備清潔、檢查與維護紀錄表": {
   "file": "equipment-maintenance-record.pdf",
   "download": "器材設備清潔、檢查與維護紀錄表.pdf",
   "pages": 1,
-  "sha1": "34b89ad3a01a"
+  "sha1": "e9808bb6b29c"
  },
  "物品借用單": {
   "file": "item-loan-and-repair.pdf",
   "download": "物品借用單＋財產物品請修單.pdf",
   "pages": 2,
-  "sha1": "3897c9f6e4aa"
+  "sha1": "059fb8264cdb"
  },
  "附件一：通報記錄單（個案／案家使用）": {
   "file": "ch10-incident-record-client.pdf",
   "download": "附件一：通報記錄單（個案／案家使用）.pdf",
   "pages": 1,
-  "sha1": "642b3365b1c9"
+  "sha1": "694011083da9"
  },
  "附件一：通報記錄單（單位人員使用）": {
   "file": "ch10-incident-record-staff.pdf",
   "download": "附件一：通報記錄單（單位人員使用）.pdf",
   "pages": 1,
-  "sha1": "2f466c625b44"
+  "sha1": "5569e45ee9a7"
  },
  "附件三：緊急及意外事件原因分析改善與追蹤表": {
   "file": "incident-analysis-followup.pdf",
   "download": "附件三：緊急及意外事件原因分析改善與追蹤表.pdf",
   "pages": 1,
-  "sha1": "312461b41524"
+  "sha1": "afa18839b99d"
  },
  "實習評分表": {
   "file": "internship-evaluation.pdf",
   "download": "實習評分表.pdf",
   "pages": 1,
-  "sha1": "dbf0a763b91c"
+  "sha1": "8ccadf05095a"
  },
  "附件二：個案異常事件通報單": {
   "file": "client-incident-report.pdf",
   "download": "附件二：個案異常事件通報單.pdf",
   "pages": 2,
-  "sha1": "060e9b6e1d54"
+  "sha1": "da9116b5c154"
  },
  "通報記錄單（個案／案家使用）": {
   "file": "ch15-incident-record-client.pdf",
   "download": "附件六：通報記錄單（個案／案家使用）.pdf",
   "pages": 1,
-  "sha1": "11f336de5957"
+  "sha1": "806031b680b6"
  },
  "通報記錄單（單位人員使用）": {
   "file": "ch15-incident-record-staff.pdf",
   "download": "附件六：通報記錄單（單位人員使用）.pdf",
   "pages": 1,
-  "sha1": "fed162c1d0ba"
+  "sha1": "97ab91f39c72"
  },
  "財產物品請修單": {
   "file": "item-loan-and-repair.pdf",
   "download": "物品借用單＋財產物品請修單.pdf",
   "pages": 2,
-  "sha1": "3897c9f6e4aa"
+  "sha1": "059fb8264cdb"
  },
  "緊急及意外事件原因分析改善與追蹤表": {
   "file": "incident-analysis-followup.pdf",
   "download": "附件三：緊急及意外事件原因分析改善與追蹤表.pdf",
   "pages": 1,
-  "sha1": "312461b41524"
+  "sha1": "afa18839b99d"
  },
  "個案異常事件通報單": {
   "file": "client-incident-report.pdf",
   "download": "附件二：個案異常事件通報單.pdf",
   "pages": 2,
-  "sha1": "060e9b6e1d54"
+  "sha1": "da9116b5c154"
  },
- "_generated": "2026-12-30T12:16:29",
- "_source_sha1": "960fb668b3f3"
+ "手部衛生遵從性與正確性檢核表": {
+  "file": "hand-hygiene-audit.pdf",
+  "download": "手部衛生遵從性與正確性檢核表.pdf",
+  "pages": 1,
+  "sha1": "faec9607f1ef"
+ },
+ "_generated": "2026-12-30T23:48:55",
+ "_source_sha1": "addb96b32ae4"
 }
